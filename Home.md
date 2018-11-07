@@ -1,4 +1,4 @@
 Welcome to the Creative-Approaches wiki!
 
-* Homework
+* [Homework](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework
 * Resources | Inspiration 
