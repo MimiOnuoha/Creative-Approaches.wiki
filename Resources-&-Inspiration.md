@@ -7,7 +7,7 @@ Below is a list of various artworks and projects, some that fit within the field
 This is an edit-able page, so feel free to add works that you're mulling over or that resonate with you. They could prove useful to your fellow classmates. 
 
 ### An Incomplete List 
-- [Wooden Mirror](https://www.youtube.com/watch?v=1ZPJ0U_kpNg) - **Danny Rozin **| This legendary work combines wood, servo motors, and the act of reflection to create a piece that is computational, organic, and endlessly pleasing. 
+- [Wooden Mirror](https://www.youtube.com/watch?v=1ZPJ0U_kpNg) - **Danny Rozin**| This legendary work combines wood, servo motors, and the act of reflection to create a piece that is computational, organic, and endlessly pleasing. 
 - [Untitled #4](https://manpodcast.com/portfolio/no-205-howardena-pindell-renoirsucks/)(scroll down to see work) - **Howardena Pindell** | Pindell's explorations of grids and numbers are as much about drawing and math as they about exploring rigidity.
 - [Conflict Kitchen](https://www.conflictkitchen.org/) - **Jon Rubin, Dawn Weleski, Brett Yasko** | The Conflict Kitchen only serves food from places the US is in conflict with. 
 - [Solid Light Works](https://pioneerworks.org/exhibitions/anthony-mccall-solid-light-works/) - **Anthony McCall** | _McCall treats light as structure, impermanence, painting, architecture, call. _
@@ -16,5 +16,5 @@ This is an edit-able page, so feel free to add works that you're mulling over or
 - [MetaCloud](https://pioneerworks.org/exhibitions/jean-shin-metacloud/) - **Jean Shin** | The Cloud, as rendered through Shin's emphasis on objecthood and physicality.
 - [PAPER:work](http://tahirk.com/paperwork/) - **Tahir Carl Karmali** | Paper as medium, artifact, legitimizer, and window to more 
 - [Eulogy for the Dyke Bar](https://www.maconreed.com/eulogyforthedykebar/) - **Macon Reed** | Reed uses her trademark bright colors and sculpture for the aims of [social practice](https://en.wikipedia.org/wiki/Social_practice_(art)), to recreate and put forth sites that no longer exist, or could. 
-- [The Guantanamo Bay Museum of Art and History](http://www.guantanamobaymuseum.org/) - **Ian Alan Paul **| A fictional museum that functions as a real provocation in virtual space. 
+- [The Guantanamo Bay Museum of Art and History](http://www.guantanamobaymuseum.org/) - **Ian Alan Paul**| A fictional museum that functions as a real provocation in virtual space. 
 
