@@ -7,8 +7,8 @@ Below is a list of various artworks and projects, some that fit within the field
 This is an edit-able page, so feel free to add works that you're mulling over or that resonate with you. They could prove useful to your fellow classmates. 
 
 ### An Incomplete List 
-- [Wooden Mirror](https://www.youtube.com/watch?v=1ZPJ0U_kpNg) - Danny Rozin | This legendary work combines wood, servo motors, and the act of reflection to create a piece that is computational, organic, and endlessly pleasing. 
-- [Untitled #4](https://manpodcast.com/portfolio/no-205-howardena-pindell-renoirsucks/)(scroll down to see work) - Howardena Pindell | Pindell's explorations of grids and numbers are as much about drawing and math as they about exploring rigidity.
+- [Wooden Mirror](https://www.youtube.com/watch?v=1ZPJ0U_kpNg) - Danny Rozin | *This legendary work combines wood, servo motors, and the act of reflection to create a piece that is computational, organic, and endlessly pleasing.* 
+- [Untitled #4](https://manpodcast.com/portfolio/no-205-howardena-pindell-renoirsucks/)(scroll down to see work) - Howardena Pindell | *Pindell's explorations of grids and numbers are as much about drawing and math as they about exploring rigidity*.
 - [Solid Light Works](https://pioneerworks.org/exhibitions/anthony-mccall-solid-light-works/) - Anthony McCall | McCall views light as structure, impermanence, painting, architecture, call. 
 - [I Was Raised on the Internet](https://www.mcachicago.org/Publications/Websites/I-Was-Raised-On-The-Internet) - multiple artists, exhibition at the MCA Chicago
 - [White Li(n)es](http://www.whitechapelgallery.org/exhibitions/bart-lodewijks-white-lines/) - Bart Lodewijks| Lodewijks shows how the simple medium of chalk changes as it meets public and private spaces and architecture 
