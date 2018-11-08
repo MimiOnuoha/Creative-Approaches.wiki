@@ -14,3 +14,6 @@ This is an edit-able page, so feel free to add works that you're mulling over or
 - [White Li(n)es](http://www.whitechapelgallery.org/exhibitions/bart-lodewijks-white-lines/) - Bart Lodewijks| Lodewijks shows how the simple medium of chalk changes as it meets public and private spaces and architecture 
 - [MetaCloud](https://pioneerworks.org/exhibitions/jean-shin-metacloud/) - Jean Shin | The Cloud, made into a physical artifact that 
 - [PAPER:work](http://tahirk.com/paperwork/) - Tahir Carl Karmali | Paper as medium, artifact, legitimizer, and window to more 
+- [Eulogy for the Dyke Bar](https://www.maconreed.com/eulogyforthedykebar/) - Macon Reed | Reed uses her trademark bright colors and sculpture for the aims of [social practice](https://en.wikipedia.org/wiki/Social_practice_(art)), to recreate and put forth sites that no longer exist, or could. 
+- [The Guantanamo Bay Museum of Art and History](http://www.guantanamobaymuseum.org/) - Ian Alan Paul | A fictional museum that functions as a real provocation in virtual space. 
+
