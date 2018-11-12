@@ -4,3 +4,4 @@
 
 ### Week 10 (November 7)
 - Your Name -- [week 10 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
+- Seungin Lyu -- [week 10 blogpost](https://seungin-lyu.com/2018/11/12/automation-and-representations.html)
