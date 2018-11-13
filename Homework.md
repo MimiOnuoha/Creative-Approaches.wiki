@@ -6,3 +6,4 @@
 - Your Name -- [week 10 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
 - Seungin Lyu -- [week 10 blogpost](https://seungin-lyu.com/2018/11/12/automation-and-representations.html)
 - Henry Rachootin --[week 10 blogpost](https://sportsracer48.github.io/2018-11-12-Automation/)
+- David Freeman --[week 10 blogpost](https://davefreem.github.io/2018-11-12-AI-and-Ideation/)
