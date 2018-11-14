@@ -13,3 +13,4 @@
 - Gracey Wilson -- [Week 10 Blogpost](https://gracey.home.blog/2018/11/14/thoughts-on-algorithms-society/)
 - Sean Szymanski -- [Week 10 Blogpost](https://sites.google.com/view/seanszymanski/blog-5)
 - Missoury Lytle -- [Week 10 Blogpost](https://missouryblog.wordpress.com/week-ten/)
+- Jai Patil -- [Week 10 Blogpost](https://jpatil6.github.io/creativeapproaches2/articles/2018/11/14/Automated-Societies.html)
