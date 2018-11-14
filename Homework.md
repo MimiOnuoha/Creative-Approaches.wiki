@@ -9,3 +9,4 @@
 - David Freeman --[week 10 blogpost](https://davefreem.github.io/2018-11-12-AI-and-Ideation/)
 - Camille Xue -- [Week 10 Blogpost](https://camillexue.github.io/Creative-Approaches-to-Emerging-Tech/2018-11-13-automation.html)
 - Izzy Harrison -- [week 10 blogpost](https://medium.com/@izzyjadeharrison/caet-hw-hunch-and-reading-response-96134c75e09b)
+- Miranda Lao -- [week 10 blogpost](https://mirdbird.github.io/2018-11-10-mirror-mirror/)
