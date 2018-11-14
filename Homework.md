@@ -12,3 +12,4 @@
 - Miranda Lao -- [week 10 blogpost](https://mirdbird.github.io/2018-11-10-mirror-mirror/)
 - Gracey Wilson -- [Week 10 Blogpost](https://gracey.home.blog/2018/11/14/thoughts-on-algorithms-society/)
 - Sean Szymanski -- [Week 10 Blogpost](https://sites.google.com/view/seanszymanski/blog-5)
+- Missoury Lytle -- [week 10 blogpost](https://missouryblog.wordpress.com/week-ten/)
