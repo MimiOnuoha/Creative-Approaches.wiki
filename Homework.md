@@ -7,3 +7,4 @@
 - Seungin Lyu -- [week 10 blogpost](https://seungin-lyu.com/2018/11/12/automation-and-representations.html)
 - Henry Rachootin --[week 10 blogpost](https://sportsracer48.github.io/2018-11-12-Automation/)
 - David Freeman --[week 10 blogpost](https://davefreem.github.io/2018-11-12-AI-and-Ideation/)
+- Camille Xue -- [Week 10 Blogpost](https://camillexue.github.io/Creative-Approaches-to-Emerging-Tech/2018-11-13-automation.html)
