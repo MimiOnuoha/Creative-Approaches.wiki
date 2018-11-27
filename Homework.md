@@ -4,11 +4,11 @@
 
 ### Week 11 (November 28)
 - Your Name -- [week 11 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
-
+- David Freeman -- [Project 3 Update](https://davefreem.github.io/2018-11-25-Project-3-Update/)
+- Danny Kang -- [Project3 Update](https://dannycreativetech.com/)
 
 ### Week 10 (November 14)
 - Your Name -- [week 10 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
-- Danny Kang -- [Project3 Update](https://dannycreativetech.com/)
 - Seungin Lyu -- [week 10 blogpost](https://seungin-lyu.com/2018/11/12/automation-and-representations.html)
 - Henry Rachootin --[week 10 blogpost](https://sportsracer48.github.io/2018-11-12-Automation/)
 - David Freeman --[week 10 blogpost](https://davefreem.github.io/2018-11-12-AI-and-Ideation/)
@@ -19,4 +19,4 @@
 - Sean Szymanski -- [Week 10 Blogpost](https://sites.google.com/view/seanszymanski/blog-5)
 - Missoury Lytle -- [Week 10 Blogpost](https://missouryblog.wordpress.com/week-ten/)
 - Jai Patil -- [Week 10 Blogpost](https://jpatil6.github.io/creativeapproaches2/articles/2018/11/14/Automated-Societies.html)
-- David Freeman -- [Project 3 Update](https://davefreem.github.io/2018-11-25-Project-3-Update/)
+
