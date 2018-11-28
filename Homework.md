@@ -13,6 +13,8 @@
 - Seungin -- [Project 3 update](https://seungin-lyu.com/2018/11/28/bookmarkticons.html)
 - Miranda -- [Project 3 update](https://mirdbird.github.io/2018-11-27-in-the-image-of/)
 - Gracey -- [Project 3 update](https://gracey.home.blog/2018/11/28/current-project-choices/)
+- Jai and Florian -- [Project 3 update](https://jpatil6.github.io/creativeapproaches2/articles/2018/11/28/Project-3-update.html)
+
 
 ### Week 10 (November 14)
 - Your Name -- [week 10 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
