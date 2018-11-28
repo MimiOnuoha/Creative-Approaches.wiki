@@ -10,6 +10,7 @@
 - Isaac Getto -- [Project 3 Update](https://idgetto.github.io/2018-11-27-project-3-update/)
 - Liz & Henry -- [Project 3 'Update'](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Magic-Portal)
 - Apurva -- [Project 3 update](https://apurvaraman.github.io/2018-11-27-week11/)
+- Seungin -- [Project 3 update](https://seungin-lyu.com/2018/11/28/bookmarkticons.html)
 
 ### Week 10 (November 14)
 - Your Name -- [week 10 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
