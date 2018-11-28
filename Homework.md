@@ -4,6 +4,7 @@
 
 ### Week 11 (November 28)
 - Your Name -- [week 11 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
+- Yann Jaffrennou -- [Project 3 update](https://github.com/YJaff/Creative-Approaches-to-Emerging-Technologies/blob/master/Final%20Project.md)
 - David Freeman -- [Project 3 Update](https://davefreem.github.io/2018-11-25-Project-3-Update/)
 - Danny Kang -- [Project3 Update](https://dannycreativetech.com/)
 - Isaac Getto -- [Project 3 Update](https://idgetto.github.io/2018-11-27-project-3-update/)
@@ -21,4 +22,3 @@
 - Sean Szymanski -- [Week 10 Blogpost](https://sites.google.com/view/seanszymanski/blog-5)
 - Missoury Lytle -- [Week 10 Blogpost](https://missouryblog.wordpress.com/week-ten/)
 - Jai Patil -- [Week 10 Blogpost](https://jpatil6.github.io/creativeapproaches2/articles/2018/11/14/Automated-Societies.html)
-
