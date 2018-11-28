@@ -7,6 +7,7 @@
 - David Freeman -- [Project 3 Update](https://davefreem.github.io/2018-11-25-Project-3-Update/)
 - Danny Kang -- [Project3 Update](https://dannycreativetech.com/)
 - Isaac Getto -- [Project 3 Update](https://idgetto.github.io/2018-11-27-project-3-update/)
+- Liz & Henry -- [Project 3 'Update'](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Magic-Portal)
 
 ### Week 10 (November 14)
 - Your Name -- [week 10 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
