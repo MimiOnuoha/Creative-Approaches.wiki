@@ -12,6 +12,8 @@
 - Apurva -- [Project 3 update](https://apurvaraman.github.io/2018-11-27-week11/)
 - Seungin -- [Project 3 update](https://seungin-lyu.com/2018/11/28/bookmarkticons.html)
 - Miranda -- [Project 3 update](https://mirdbird.github.io/2018-11-27-in-the-image-of/)
+- Gracey -- [Project 3 update](https://gracey.home.blog/2018/11/28/current-project-choices/)
+
 ### Week 10 (November 14)
 - Your Name -- [week 10 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
 - Seungin Lyu -- [week 10 blogpost](https://seungin-lyu.com/2018/11/12/automation-and-representations.html)
