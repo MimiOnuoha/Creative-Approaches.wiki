@@ -2,6 +2,9 @@
 1. Do the assignment for the week.
 2. Using the edit button at the top right, post your name and the link to the assignment under the appropriate week. If you don't want to post it publicly here, you can always submit using the [homework form](https://goo.gl/forms/q63gysDdtad3HrWF2 ) instead. 
 
+### Week 12 (December 5)
+- Seungin -- [Project 3 update](https://seungin-lyu.com/2018/12/05/bookmarkticon-updated.html)
+
 ### Week 11 (November 28)
 - Your Name -- [week 11 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
 - Yann Jaffrennou -- [Project 3 update](https://github.com/YJaff/Creative-Approaches-to-Emerging-Technologies/blob/master/Final%20Project.md)
