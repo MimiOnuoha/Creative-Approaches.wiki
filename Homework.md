@@ -4,6 +4,7 @@
 
 ### Week 12 (December 5)
 - Seungin -- [Project 3 update](https://seungin-lyu.com/2018/12/05/bookmarkticon-updated.html)
+- Miranda -- [Project 3 update](https://mirdbird.github.io/2018-12-05-copy-paste/)
 
 ### Week 11 (November 28)
 - Your Name -- [week 11 blogpost](https://github.com/MimiOnuoha/Creative-Approaches/wiki/Homework)
