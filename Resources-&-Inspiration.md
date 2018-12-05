@@ -18,5 +18,5 @@ This is an edit-able page, so feel free to add works that you're mulling over or
 - [Eulogy for the Dyke Bar](https://www.maconreed.com/eulogyforthedykebar/) - **Macon Reed** | Reed uses her trademark bright colors and sculpture for the aims of [social practice](https://en.wikipedia.org/wiki/Social_practice_(art)), to recreate and put forth sites that no longer exist, or could. 
 - [The Guantanamo Bay Museum of Art and History](http://www.guantanamobaymuseum.org/) - **Ian Alan Paul**| A fictional museum that functions as a real provocation in virtual space. 
 - [Robert Wechsler](http://robertwechsler.com/) - If you haven't checked out Robert's portfolio, you absolutely should. It is really stunning and wonderful to have Robert around campus as a resource and inspiration. 
-- [Alexandra Bell](http://www.alexandrabell.com/)
-- [Julia Weist](https://www.newyorker.com/culture/culture-desk/a-new-word-on-the-internet?irgwc=1&source=affiliate_impactpmx_12f6tote_desktop_adgoal%20GmbH&mbid=affiliate_impactpmx_12f6tote_desktop_adgoal%20GmbH)
+- [Alexandra Bell](http://www.alexandrabell.com/) - see the CounterNarratives series 
+- [Julia Weist](https://www.newyorker.com/culture/culture-desk/a-new-word-on-the-internet?irgwc=1&source=affiliate_impactpmx_12f6tote_desktop_adgoal%20GmbH&mbid=affiliate_impactpmx_12f6tote_desktop_adgoal%20GmbH) 
