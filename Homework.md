@@ -2,8 +2,12 @@
 1. Do the assignment for the week.
 2. Using the edit button at the top right, post your name and the link to the assignment under the appropriate week. If you don't want to post it publicly here, you can always submit using the [homework form](https://goo.gl/forms/q63gysDdtad3HrWF2 ) instead. 
 
-### Week 12 (December 5)
+### Week 13 (December 12)
 - Danny --  [Project 3 Documentation post](https://dannycreativetech.com/)
+- Seungin -- [Project 3 update](https://seungin-lyu.com/2018/12/11/bookmarks-made-out-of-bookmarkticons.html)
+
+### Week 12 (December 5)
+
 - Seungin -- [Project 3 update](https://seungin-lyu.com/2018/12/05/bookmarkticon-updated.html)
 - Miranda -- [Project 3 update](https://mirdbird.github.io/2018-12-05-copy-paste/)
 
