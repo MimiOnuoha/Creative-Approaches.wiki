@@ -6,7 +6,7 @@
 - Danny --  [Project 3 Documentation post](https://dannycreativetech.com/)
 - Seungin -- [Project 3 Documentation post](https://seungin-lyu.com/2018/12/11/bookmarks-made-out-of-bookmarkticons.html)
 - Miranda -- [Project 3 Documentation post](https://mirdbird.github.io/2018-12-11-can-you-make-it-last-forever/)
-
+- Izzy -- [Proejct 3 Documentation post](https://medium.com/@izzyjadeharrison/public-deletion-535a8fe4ac74)
 ### Week 12 (December 5)
 
 - Seungin -- [Project 3 update](https://seungin-lyu.com/2018/12/05/bookmarkticon-updated.html)
