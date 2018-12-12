@@ -10,6 +10,7 @@
 - Camille and Christian - [Project 3 Documentation Post](https://camillexue.github.io/Creative-Approaches-to-Emerging-Tech/2018-12-12-wildfire.html)
 - Apurva -- [Project 3 Documentation post](https://apurvaraman.github.io/2018-12-11-2018-12-12-week14/)
 - Isaac -- [Project 3 Documentation Post](https://idgetto.github.io/2018-12-11-final-project-documentation/)
+- Gracey -- [Project 3 Documentation Post](http://gracey.home.blog/2018/12/12/intelligence/)
 
 ### Week 12 (December 5)
 
