@@ -8,6 +8,7 @@
 - Miranda -- [Project 3 Documentation post](https://mirdbird.github.io/2018-12-11-can-you-make-it-last-forever/)
 - Izzy -- [Proejct 3 Documentation post](https://medium.com/@izzyjadeharrison/public-deletion-535a8fe4ac74)
 - Camille and Christian - [Project 3 Documentation Post](https://camillexue.github.io/Creative-Approaches-to-Emerging-Tech/2018-12-12-wildfire.html)
+- Apurva -- [Project 3 Documentation post](https://apurvaraman.github.io/2018-12-11-2018-12-12-week14/)
 
 ### Week 12 (December 5)
 
