@@ -12,6 +12,7 @@
 - Isaac -- [Project 3 Documentation Post](https://idgetto.github.io/2018-12-11-final-project-documentation/)
 - Gracey -- [Project 3 Documentation Post](http://gracey.home.blog/2018/12/12/intelligence/)
 - Henry, Liz, and Rowan -- [Project 3 Documentation Post](https://sportsracer48.github.io/2018-12-12-Magic-Octogram/)
+- Davie -- [Project 3 Documentation Post](https://davefreem.github.io/2018-12-14-Black-Boxes/)
 
 ### Week 12 (December 5)
 
